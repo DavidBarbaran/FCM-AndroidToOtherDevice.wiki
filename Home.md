@@ -3,9 +3,11 @@
 
 <img src="https://i.imgur.com/vIegvBY.png" width="100%">
 
+
 **Second:** A pop up will open and select the option "Project configuration".
 
 <img src="https://i.imgur.com/MzYTDei.png" width="100%">
+
 
 **Third:** Once in the project configuration go to the option "Cloud Messaging", there is the legacy server key.
 
