@@ -1,0 +1,1 @@
+To obtain the key from the legacy server you must follow the following steps
