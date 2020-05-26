@@ -1,4 +1,4 @@
-### To obtain the key from the legacy server you must follow the following steps:
+### To obtain the server key, you must follow the following steps:
 **First:** Enter the firebase console and click on the configuration button.  
 
 <img src="https://i.imgur.com/vIegvBY.png" width="100%"><br/>
@@ -7,6 +7,6 @@
 
 <img src="https://i.imgur.com/MzYTDei.png" width="100%"><br/>
 
-**Third:** Once in the project configuration go to the option "Cloud Messaging", there is the legacy server key.  
+**Third:** Once in the project configuration go to the option "Cloud Messaging", there is the server key.  
 
-<img src="https://i.imgur.com/gJohbph.png" width="100%">
+<img src="https://i.imgur.com/NfAwptM.png" width="100%">
